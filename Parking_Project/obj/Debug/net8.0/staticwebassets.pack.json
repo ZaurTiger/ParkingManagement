@@ -1,0 +1,41 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Alik\\RiderProjects\\Parking_Project\\Parking_Project\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\Parking_Project.bundle.scp.css",
+      "PackagePath": "staticwebassets\\Parking_Project.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\Alik\\RiderProjects\\Parking_Project\\Parking_Project\\wwwroot\\app.css",
+      "PackagePath": "staticwebassets\\app.css"
+    },
+    {
+      "Id": "C:\\Users\\Alik\\RiderProjects\\Parking_Project\\Parking_Project\\wwwroot\\bootstrap\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Alik\\RiderProjects\\Parking_Project\\Parking_Project\\wwwroot\\bootstrap\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Alik\\RiderProjects\\Parking_Project\\Parking_Project\\wwwroot\\favicon.png",
+      "PackagePath": "staticwebassets\\favicon.png"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Parking_Project.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.Parking_Project.props",
+      "PackagePath": "build\\Parking_Project.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.Parking_Project.props",
+      "PackagePath": "buildMultiTargeting\\Parking_Project.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.Parking_Project.props",
+      "PackagePath": "buildTransitive\\Parking_Project.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
